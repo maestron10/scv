@@ -23,48 +23,32 @@ http://teoplatinum.com:8080/play/Hjm6MR8s-E2ZHSEKeAW4_fxGbt7XdRu0FPfccp6YoheDJZK
 #EXTINF:-1,DAZN 5 Full HD
 http://teoplatinum.com:8080/play/Hjm6MR8s-E2ZHSEKeAW4_aAEbyGoYlOQMUBvdbcJPA6-1Hgi10qvLtVnNKrQAQsv
 
-
-
+#EXTINF:-1, ===dogs===
+#EXTINF:-1,PT - SPORT TV 1 FHD
+http://2057.dgpls.net:2082/330054759576306/476888/123380
+#EXTINF:-1,PT - SPORT TV 2 FHD
+http://2057.dgpls.net:2082/330054759576306/476888/123373
+#EXTINF:-1,PT - SPORT TV 3 FHD
+http://2057.dgpls.net:2082/330054759576306/476888/123368
+#EXTINF:-1,PT - SPORT TV 4 FHD
+http://2057.dgpls.net:2082/330054759576306/476888/123364
+#EXTINF:-1,PT - SPORT TV 5 FHD
+http://2057.dgpls.net:2082/330054759576306/476888/123360
+#EXTINF:-1,PT - BTV 1 FHD
+http://2057.dgpls.net:2082/330054759576306/476888/12339
+EXTINF:-1,PT - DAZN 1 FHD
+http://2057.dgpls.net:2082/330054759576306/476888/123432
+#EXTINF:-1,PT - DAZN 2 FHD
+http://2057.dgpls.net:2082/330054759576306/476888/123425
+#EXTINF:-1,PT - DAZN 3 FHD
+http://2057.dgpls.net:2082/330054759576306/476888/123422
+#EXTINF:-1,PT - DAZN 4 FHD
+http://2057.dgpls.net:2082/330054759576306/476888/123416
+#EXTINF:-1,PT - DAZN 5 FHD
+http://2057.dgpls.net:2082/330054759576306/476888/123412
 
 #EXTINF:-1, ===Tv do Costa===
-#EXTINF:-1 tvg-id="sporttv1.pt" tvg-name="SPORT TV 1 [FHD]" tvg-logo="http://xlogos.ddns.net/logos2024/SPORT%20TV%201%20HD.png" group-title="PT",SPORT TV 1 [FHD]
-https://tvdocosta.xyz/wmQkCqCeDVFv/8qbAKvH8w6w8/80
-#EXTINF:-1 tvg-id="sporttv2.pt" tvg-name="SPORT TV 2 [FHD]" tvg-logo="http://xlogos.ddns.net/logos2024/SPORT%20TV%202%20HD.png" group-title="PT",SPORT TV 2 [FHD]
-https://tvdocosta.xyz/wmQkCqCeDVFv/8qbAKvH8w6w8/83
-#EXTINF:-1 tvg-id="sporttv3.pt" tvg-name="SPORT TV 3 [FHD]" tvg-logo="http://xlogos.ddns.net/logos2024/SPORT%20TV%203%20HD.png" group-title="PT",SPORT TV 3 [FHD]
-https://tvdocosta.xyz/wmQkCqCeDVFv/8qbAKvH8w6w8/86
-#EXTINF:-1 tvg-id="sporttv4.pt" tvg-name="SPORT TV 4 [FHD]" tvg-logo="http://xlogos.ddns.net/logostv/sport-tv4.png" group-title="PT",SPORT TV 4 [FHD]
-https://tvdocosta.xyz/wmQkCqCeDVFv/8qbAKvH8w6w8/88
-#EXTINF:-1 tvg-id="sporttv5.pt" tvg-name="SPORT TV 5 [FHD]" tvg-logo="http://xlogos.ddns.net/logostv/sport-tv5.png" group-title="PT",SPORT TV 5 [FHD]
-https://tvdocosta.xyz/wmQkCqCeDVFv/8qbAKvH8w6w8/90
-#EXTINF:-1 tvg-id="benficatv.pt" tvg-name="BTV [FHD]" tvg-logo="http://xlogos.ddns.net/logos2024/BTV%20HD.png" group-title="PT",BTV [FHD]
-https://tvdocosta.xyz/wmQkCqCeDVFv/8qbAKvH8w6w8/73
-#EXTINF:-1 tvg-id="elevensports1.pt" tvg-name="DAZN 1 [FHD]" tvg-logo="http://xlogos.ddns.net/logos2024/dazn.png" group-title="PT",DAZN 1 [FHD]
-https://tvdocosta.xyz/wmQkCqCeDVFv/8qbAKvH8w6w8/94
-#EXTINF:-1 tvg-id="elevensports2.pt" tvg-name="DAZN 2 [FHD]" tvg-logo="http://xlogos.ddns.net/logos2024/dazn.png" group-title="PT",DAZN 2 [FHD]
-https://tvdocosta.xyz/wmQkCqCeDVFv/8qbAKvH8w6w8/97
-#EXTINF:-1 tvg-id="elevensports3.pt" tvg-name="DAZN 3 [FHD]" tvg-logo="http://xlogos.ddns.net/logos2024/dazn.png" group-title="PT",DAZN 3 [FHD]
-https://tvdocosta.xyz/wmQkCqCeDVFv/8qbAKvH8w6w8/100
-#EXTINF:-1 tvg-id="elevensports4.pt" tvg-name="DAZN 4 [FHD]" tvg-logo="http://xlogos.ddns.net/logos2024/dazn.png" group-title="PT",DAZN 4 [FHD]
-https://tvdocosta.xyz/wmQkCqCeDVFv/8qbAKvH8w6w8/101
-#EXTINF:-1 tvg-id="elevensports5.pt" tvg-name="DAZN 5 [HD]" tvg-logo="http://xlogos.ddns.net/logos2024/dazn.png" group-title="PT",DAZN 5 [HD]
-https://tvdocosta.xyz/wmQkCqCeDVFv/8qbAKvH8w6w8/102
-#EXTINF:-1 tvg-id="" tvg-name="UK: TNT Sports 1" tvg-logo="" group-title="PT",UK: TNT Sports 1
-https://tvdocosta.xyz/wmQkCqCeDVFv/8qbAKvH8w6w8/122581
-#EXTINF:-1 tvg-id="" tvg-name="UK: TNT Sports 2" tvg-logo="" group-title="PT",UK: TNT Sports 2
-https://tvdocosta.xyz/wmQkCqCeDVFv/8qbAKvH8w6w8/122580
-#EXTINF:-1 tvg-id="" tvg-name="UK: TNT Sports 3" tvg-logo="" group-title="PT",UK: TNT Sports 3
-https://tvdocosta.xyz/wmQkCqCeDVFv/8qbAKvH8w6w8/122579
-#EXTINF:-1 tvg-id="" tvg-name="UK: TNT Sports 5" tvg-logo="" group-title="PT",UK: TNT Sports 5
-https://tvdocosta.xyz/wmQkCqCeDVFv/8qbAKvH8w6w8/122578
-#EXTINF:-1 tvg-id="" tvg-name="UK: TNT Sports 6" tvg-logo="" group-title="PT",UK: TNT Sports 6
-https://tvdocosta.xyz/wmQkCqCeDVFv/8qbAKvH8w6w8/122577
-#EXTINF:-1 tvg-id="" tvg-name="UK: TNT Sports 7" tvg-logo="" group-title="PT",UK: TNT Sports 7
-https://tvdocosta.xyz/wmQkCqCeDVFv/8qbAKvH8w6w8/122576
-#EXTINF:-1 tvg-id="" tvg-name="UK: TNT Sports 8" tvg-logo="" group-title="PT",UK: TNT Sports 8
-https://tvdocosta.xyz/wmQkCqCeDVFv/8qbAKvH8w6w8/122575
-#EXTINF:-1 tvg-id="" tvg-name="UK: TNT Sports 9" tvg-logo="" group-title="PT",UK: TNT Sports 9
-https://tvdocosta.xyz/wmQkCqCeDVFv/8qbAKvH8w6w8/122574
+#
 #EXTINF:-1, ==Allprod==
 
 #EXTINF:-1, ===Teo===
