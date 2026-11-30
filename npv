@@ -1,4 +1,56 @@
 #EXTM3U
+
+#EXTINF:-1, ===easy===
+#EXTINF:-1 tvg-id="" tvg-name="PT - BTV UHD" tvg-logo="https://go4.pw/BULGARIA/BTV.png" group-title="PT",PT - BTV UHD
+http://vca.easy747.com:80/0578694/1295K6K/1030818
+#EXTINF:-1 tvg-id="" tvg-name="PT - BTV FHD" tvg-logo="https://go4.pw/BULGARIA/BTV.png" group-title="PT",PT - BTV FHD
+http://vca.easy747.com:80/0578694/1295K6K/763939
+#EXTINF:-1 tvg-id="sporttv1.pt" tvg-name="PT - SPORT TV 1 FHD" tvg-logo="https://go4.pw/EUROPE/PORTUGAL/SPORTTV-1.png" group-title="PT",PT - SPORT TV 1 FHD
+http://vca.easy747.com:80/0578694/1295K6K/1030794
+#EXTINF:-1 tvg-id="sporttv2.pt" tvg-name="PT - SPORT TV 2 FHD" tvg-logo="https://go4.pw/EUROPE/PORTUGAL/SPORTTV-1.png" group-title="PT",PT - SPORT TV 2 FHD
+http://vca.easy747.com:80/0578694/1295K6K/764059
+#EXTINF:-1 tvg-id="sporttv3.pt" tvg-name="PT - SPORT TV 3 FHD" tvg-logo="https://go4.pw/EUROPE/PORTUGAL/SPORTTV-1.png" group-title="PT",PT - SPORT TV 3 FHD
+http://vca.easy747.com:80/0578694/1295K6K/68422
+#EXTINF:-1 tvg-id="sporttv4.pt" tvg-name="PT - SPORT TV 4 FHD" tvg-logo="https://go4.pw/EUROPE/PORTUGAL/SPORTTV-1.png" group-title="PT",PT - SPORT TV 4 FHD
+http://vca.easy747.com:80/0578694/1295K6K/764062
+#EXTINF:-1 tvg-id="sporttv5.pt" tvg-name="PT - SPORT TV 5 FHD" tvg-logo="https://go4.pw/EUROPE/PORTUGAL/SPORTTV-1.png" group-title="PT",PT - SPORT TV 5 FHD
+http://vca.easy747.com:80/0578694/1295K6K/764064
+#EXTINF:-1 tvg-id="elevensports1.pt" tvg-name="PT - DAZN 1 FHD" tvg-logo="https://go4.pw/FRANCE/DAZN.png" group-title="PT",PT - DAZN 1 FHD
+http://vca.easy747.com:80/0578694/1295K6K/763969
+#EXTINF:-1 tvg-id="elevensports2.pt" tvg-name="PT - DAZN 2 FHD" tvg-logo="https://go4.pw/FRANCE/DAZN.png" group-title="PT",PT - DAZN 2 FHD
+http://vca.easy747.com:80/0578694/1295K6K/763971
+#EXTINF:-1 tvg-id="elevensports3.pt" tvg-name="PT - DAZN 3 FHD" tvg-logo="https://go4.pw/FRANCE/DAZN.png" group-title="PT",PT - DAZN 3 FHD
+http://vca.easy747.com:80/0578694/1295K6K/763973
+#EXTINF:-1 tvg-id="elevensports4.pt" tvg-name="PT - DAZN 4 FHD" tvg-logo="https://go4.pw/FRANCE/DAZN.png" group-title="PT",PT - DAZN 4 FHD
+http://vca.easy747.com:80/0578694/1295K6K/763975
+#EXTINF:-1 tvg-id="elevensports5.pt" tvg-name="PT - DAZN 5 FHD" tvg-logo="https://go4.pw/FRANCE/DAZN.png" group-title="PT",PT - DAZN 5 FHD
+http://vca.easy747.com:80/0578694/1295K6K/763977
+
+
+#EXTINF:-1, ===big===
+#EXTINF:-1 tvg-id="" tvg-name="PT| BTV 1 FHD" tvg-logo="https://lo1.in/por/btv1.png" group-title="PT",PT| BTV 1 FHD
+http://bigdonkeyfanz.com:8080/MAGGCG2TS7X/BYE88C8Z/30704
+#EXTINF:-1 tvg-id="sporttv1.pt" tvg-name="PT| SPORT TV 1 FHD" tvg-logo="https://lo1.in/por/sptv1.png" group-title="PT",PT| SPORT TV 1 FHD
+http://bigdonkeyfanz.com:8080/MAGGCG2TS7X/BYE88C8Z/30689
+#EXTINF:-1 tvg-id="sporttv2.pt" tvg-name="PT| SPORT TV 2 FHD" tvg-logo="https://lo1.in/por/spttvv2.png" group-title="PT",PT| SPORT TV 2 FHD
+http://bigdonkeyfanz.com:8080/MAGGCG2TS7X/BYE88C8Z/30690
+#EXTINF:-1 tvg-id="sporttv3.pt" tvg-name="PT| SPORT TV 3 FHD" tvg-logo="https://lo1.in/por/spotv3.png" group-title="PT",PT| SPORT TV 3 FHD
+http://bigdonkeyfanz.com:8080/MAGGCG2TS7X/BYE88C8Z/30691
+#EXTINF:-1 tvg-id="sporttv4.pt" tvg-name="PT| SPORT TV 4 FHD" tvg-logo="https://lo1.in/por/sptvv4.png" group-title="PT",PT| SPORT TV 4 FHD
+http://bigdonkeyfanz.com:8080/MAGGCG2TS7X/BYE88C8Z/30692
+#EXTINF:-1 tvg-id="sporttv5.pt" tvg-name="PT| SPORT TV 5 FHD" tvg-logo="https://lo1.in/por/spotv5.png" group-title="PT",PT| SPORT TV 5 FHD
+http://bigdonkeyfanz.com:8080/MAGGCG2TS7X/BYE88C8Z/30693
+#EXTINF:-1 tvg-id="elevensports1.pt" tvg-name="PT| DAZN SPORT 1 FHD" tvg-logo="https://lo1.in/por/ELEVEN SPORT 1.png" group-title="PT",PT| DAZN SPORT 1 FHD
+http://bigdonkeyfanz.com:8080/MAGGCG2TS7X/BYE88C8Z/30696
+#EXTINF:-1 tvg-id="elevensports2.pt" tvg-name="PT| DAZN SPORT 2 FHD" tvg-logo="https://lo1.in/por/ELEVEN SPORT 2.png" group-title="PT",PT| DAZN SPORT 2 FHD
+http://bigdonkeyfanz.com:8080/MAGGCG2TS7X/BYE88C8Z/30697
+#EXTINF:-1 tvg-id="elevensports3.pt" tvg-name="PT| DAZN SPORT 3 FHD" tvg-logo="https://lo1.in/por/ELEVEN SPORT 3.png" group-title="PT",PT| DAZN SPORT 3 FHD
+http://bigdonkeyfanz.com:8080/MAGGCG2TS7X/BYE88C8Z/30698
+#EXTINF:-1 tvg-id="elevensports4.pt" tvg-name="PT| DAZN SPORT 4 FHD" tvg-logo="https://lo1.in/por/ELEVEN SPORT 4.png" group-title="PT",PT| DAZN SPORT 4 FHD
+http://bigdonkeyfanz.com:8080/MAGGCG2TS7X/BYE88C8Z/30699
+#EXTINF:-1 tvg-id="elevensports5.pt" tvg-name="PT| DAZN SPORT 5 FHD" tvg-logo="https://lo1.in/por/ELEVEN SPORT 5.png" group-title="PT",PT| DAZN SPORT 5 FHD
+http://bigdonkeyfanz.com:8080/MAGGCG2TS7X/BYE88C8Z/30700
+
 #EXTINF:-1, ===spadas===
 #EXTINF:-1 tvg-id="" tvg-name="|PT|  BTV 4K" tvg-logo="" group-title="PT",|PT|  BTV 4K
 http://5213b9f1d32fd6c567c09e04c29a2887.spadas.dabamen.lol:25461/Ksx5xIBZZL/966622961926/27041
