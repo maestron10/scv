@@ -1,31 +1,28 @@
 #EXTM3U
 
-#EXTINF:-1, ===easy===
-#EXTINF:-1 tvg-id="" tvg-name="PT - BTV UHD" tvg-logo="https://go4.pw/BULGARIA/BTV.png" group-title="PT",PT - BTV UHD
-http://vca.easy747.com:80/0578694/1295K6K/1030818
-#EXTINF:-1 tvg-id="" tvg-name="PT - BTV FHD" tvg-logo="https://go4.pw/BULGARIA/BTV.png" group-title="PT",PT - BTV FHD
-http://vca.easy747.com:80/0578694/1295K6K/763939
-#EXTINF:-1 tvg-id="sporttv1.pt" tvg-name="PT - SPORT TV 1 FHD" tvg-logo="https://go4.pw/EUROPE/PORTUGAL/SPORTTV-1.png" group-title="PT",PT - SPORT TV 1 FHD
-http://vca.easy747.com:80/0578694/1295K6K/1030794
-#EXTINF:-1 tvg-id="sporttv2.pt" tvg-name="PT - SPORT TV 2 FHD" tvg-logo="https://go4.pw/EUROPE/PORTUGAL/SPORTTV-1.png" group-title="PT",PT - SPORT TV 2 FHD
-http://vca.easy747.com:80/0578694/1295K6K/764059
-#EXTINF:-1 tvg-id="sporttv3.pt" tvg-name="PT - SPORT TV 3 FHD" tvg-logo="https://go4.pw/EUROPE/PORTUGAL/SPORTTV-1.png" group-title="PT",PT - SPORT TV 3 FHD
-http://vca.easy747.com:80/0578694/1295K6K/68422
-#EXTINF:-1 tvg-id="sporttv4.pt" tvg-name="PT - SPORT TV 4 FHD" tvg-logo="https://go4.pw/EUROPE/PORTUGAL/SPORTTV-1.png" group-title="PT",PT - SPORT TV 4 FHD
-http://vca.easy747.com:80/0578694/1295K6K/764062
-#EXTINF:-1 tvg-id="sporttv5.pt" tvg-name="PT - SPORT TV 5 FHD" tvg-logo="https://go4.pw/EUROPE/PORTUGAL/SPORTTV-1.png" group-title="PT",PT - SPORT TV 5 FHD
-http://vca.easy747.com:80/0578694/1295K6K/764064
-#EXTINF:-1 tvg-id="elevensports1.pt" tvg-name="PT - DAZN 1 FHD" tvg-logo="https://go4.pw/FRANCE/DAZN.png" group-title="PT",PT - DAZN 1 FHD
-http://vca.easy747.com:80/0578694/1295K6K/763969
-#EXTINF:-1 tvg-id="elevensports2.pt" tvg-name="PT - DAZN 2 FHD" tvg-logo="https://go4.pw/FRANCE/DAZN.png" group-title="PT",PT - DAZN 2 FHD
-http://vca.easy747.com:80/0578694/1295K6K/763971
-#EXTINF:-1 tvg-id="elevensports3.pt" tvg-name="PT - DAZN 3 FHD" tvg-logo="https://go4.pw/FRANCE/DAZN.png" group-title="PT",PT - DAZN 3 FHD
-http://vca.easy747.com:80/0578694/1295K6K/763973
-#EXTINF:-1 tvg-id="elevensports4.pt" tvg-name="PT - DAZN 4 FHD" tvg-logo="https://go4.pw/FRANCE/DAZN.png" group-title="PT",PT - DAZN 4 FHD
-http://vca.easy747.com:80/0578694/1295K6K/763975
-#EXTINF:-1 tvg-id="elevensports5.pt" tvg-name="PT - DAZN 5 FHD" tvg-logo="https://go4.pw/FRANCE/DAZN.png" group-title="PT",PT - DAZN 5 FHD
-http://vca.easy747.com:80/0578694/1295K6K/763977
-
+#EXTINF:-1, ===n2iptv===
+#EXTINF:-1 tvg-id="sporttv1.pt" tvg-name="Sport TV 1 FHD PT" tvg-logo="https://www.lyngsat-logo.com/logo/tv/ss/sport_tv_pt_1.png" group-title="PT",Sport TV 1 FHD PT
+http://n2ip.tv:2095/Bach1996/450650760111/68988
+#EXTINF:-1 tvg-id="sporttv2.pt" tvg-name="Sport TV 2 FHD PT" tvg-logo="https://www.lyngsat-logo.com/logo/tv/ss/sport_tv_pt_2.png" group-title="PT",Sport TV 2 FHD PT
+http://n2ip.tv:2095/Bach1996/450650760111/68991
+#EXTINF:-1 tvg-id="sporttv3.pt" tvg-name="Sport TV 3 HD PT" tvg-logo="https://logos.mypanel.one/logos/LogoEVDTV/Portugal/logos/Sport%20TV%203.png" group-title="PT",Sport TV 3 HD PT
+http://n2ip.tv:2095/Bach1996/450650760111/1310831
+#EXTINF:-1 tvg-id="sporttv4.pt" tvg-name="Sport TV 4 HD PT" tvg-logo="https://www.lyngsat-logo.com/logo/tv/ss/sport_tv_pt_4.png" group-title="PT",Sport TV 4 HD PT
+http://n2ip.tv:2095/Bach1996/450650760111/68996
+#EXTINF:-1 tvg-id="sporttv5.pt" tvg-name="Sport TV 5 HD PT" tvg-logo="https://img2.sport-tv-guide.live/images/tv-station-sport-tv-5-454.png" group-title="PT",Sport TV 5 HD PT
+http://n2ip.tv:2095/Bach1996/450650760111/68998
+#EXTINF:-1 tvg-id="elevensports1.pt" tvg-name="Eleven Sports 1 FHD PT" tvg-logo="https://logos.mypanel.one/logos/LogoEVDTV/Portugal/logos/Eleven%20Sports%201.png" group-title="PT",Eleven Sports 1 FHD PT
+http://n2ip.tv:2095/Bach1996/450650760111/69004
+#EXTINF:-1 tvg-id="elevensports2.pt" tvg-name="Eleven Sports 2 FHD" tvg-logo="https://logos.mypanel.one/logos/LogoEVDTV/Portugal/logos/Eleven%20Sports%202.png" group-title="PT",Eleven Sports 2 FHD
+http://n2ip.tv:2095/Bach1996/450650760111/69007
+#EXTINF:-1 tvg-id="elevensports3.pt" tvg-name="Eleven Sports 3 FHD PT" tvg-logo="https://logos.mypanel.one/logos/LogoEVDTV/Portugal/logos/Eleven%20Sports%203.png" group-title="PT",Eleven Sports 3 FHD PT
+http://n2ip.tv:2095/Bach1996/450650760111/69010
+#EXTINF:-1 tvg-id="elevensports4.pt" tvg-name="Eleven Sports 4 FHD PT" tvg-logo="https://logos.mypanel.one/logos/LogoEVDTV/Portugal/logos/Eleven%20Sports%204.png" group-title="PT",Eleven Sports 4 FHD PT
+http://n2ip.tv:2095/Bach1996/450650760111/69011
+#EXTINF:-1 tvg-id="" tvg-name="Eleven Sports 5 HD VIP PT" tvg-logo="https://logos.mypanel.one/logos/LogoEVDTV/Portugal/logos/DAZN%205.png" group-title="PT",Eleven Sports 5 HD VIP PT
+http://n2ip.tv:2095/Bach1996/450650760111/1310815
+#EXTINF:-1 tvg-id="benficatv.pt" tvg-name="BENFICA TV FHD PT" tvg-logo="http://138.199.27.237:8080/PORTUGAL/BENFICATV1HD.png" group-title="PT",BENFICA TV FHD PT
+http://n2ip.tv:2095/Bach1996/450650760111/68985
 
 #EXTINF:-1, ===big===
 #EXTINF:-1 tvg-id="" tvg-name="PT| BTV 1 FHD" tvg-logo="https://lo1.in/por/btv1.png" group-title="PT",PT| BTV 1 FHD
@@ -80,49 +77,4 @@ http://5213b9f1d32fd6c567c09e04c29a2887.spadas.dabamen.lol:25461/Ksx5xIBZZL/9666
 http://5213b9f1d32fd6c567c09e04c29a2887.spadas.dabamen.lol:25461/Ksx5xIBZZL/966622961926/27036
 
 
-#EXTINF:-1, ===jogo===
-#EXTINF:-1 tvg-id="BenficaTV.pt" tvg-name="Benfica TV" tvg-logo="https://raw.githubusercontent.com/StefanSilva91/iptv-logos/main/BTV.png" group-title="Desporto",Benfica TV [HD] [A+]
-http://hostengine.live/live/john/franklin/176361.ts
-#EXTINF:-1 tvg-id="BenficaTV.pt" tvg-name="Benfica TV" tvg-logo="https://raw.githubusercontent.com/StefanSilva91/iptv-logos/main/BTV.png" group-title="Desporto",Benfica TV [HD] [B+]
-http://t77ert.top:8080/70:2a:d5:24:f6:df/faZhr4atB5goGMg/179146
-#EXTINF:-1 tvg-id="benficatv.pt" tvg-name="BTV HD" tvg-logo="https://go4.pw/EUROPE/PORTUGAL/ben.png" group-title="DESPORTO CODIFICADO", BTV HD
-http://uvykqdyb.g881.net/live/NQHCP9H/CJX6HMA/68416.ts
-#EXTINF:-1 tvg-id="benficatv.pt" tvg-name="BTV HD" tvg-logo="https://go4.pw/EUROPE/PORTUGAL/ben.png" group-title="DESPORTO CODIFICADO", BTV HD
-http://uvykqdyb.g881.net/live/NQHCP9H/CJX6HMA/1030818.ts
-#EXTINF:-1 tvg-id="benficatv.pt" tvg-name="BTV HD" tvg-logo="https://go4.pw/EUROPE/PORTUGAL/ben.png" group-title="DESPORTO CODIFICADO", BTV HD
-http://uvykqdyb.g881.net/live/NQHCP9H/CJX6HMA/763939.ts
-#EXTINF:-1 tvg-id="benficatv.pt" tvg-name="BTV HD" tvg-logo="https://go4.pw/EUROPE/PORTUGAL/ben.png" group-title="DESPORTO CODIFICADO", BTV HD
-http://uvykqdyb.g881.net/live/NQHCP9H/CJX6HMA/763941.ts
-#EXTINF:-1,17:15 BENFICA x FAMALICÃO 1
-http://minhamelhordns.vip:80/24235789/46795734/2395007
-#EXTINF:-1,17:15 BENFICA x FAMALICÃO 2
-http://minhamelhordns.vip:80/24235789/46795734/2395008
-#EXTINF:-1,17:15 BENFICA x FAMALICÃO 3
-http://minhamelhordns.vip:80/24235789/46795734/2395009
-
-
 #EXTINF:-1, ===152===
-#EXTINF:-1,PT: BTV [M]
-http://152-233-46-207.user.veloxzone.com.br:80/15nprr/u5634s/303845.ts
-#EXTINF:-1,PT: SPORT TV 1 [M]
-http://152-233-46-207.user.veloxzone.com.br:80/15nprr/u5634s/303945.ts
-#EXTINF:-1,PT: SPORT TV 2 [M]
-http://152-233-46-207.user.veloxzone.com.br:80/15nprr/u5634s/303890.ts
-#EXTINF:-1,PT: SPORT TV 3 [M]
-http://152-233-46-207.user.veloxzone.com.br:80/15nprr/u5634s/303889.ts
-#EXTINF:-1,PT: SPORT TV 4 [M]
-http://152-233-46-207.user.veloxzone.com.br:80/15nprr/u5634s/303888.ts
-#EXTINF:-1,PT: SPORT TV 5 [M]
-http://152-233-46-207.user.veloxzone.com.br:80/15nprr/u5634s/303944.ts
-#EXTINF:-1,PT: ELEVEN SPORTS 1 [M]
-http://152-233-46-207.user.veloxzone.com.br:80/15nprr/u5634s/303824.ts
-#EXTINF:-1,PT: ELEVEN SPORTS 2 [M]
-http://152-233-46-207.user.veloxzone.com.br:80/15nprr/u5634s/303823.ts
-#EXTINF:-1,PT: ELEVEN SPORTS 3 [M]
-http://152-233-46-207.user.veloxzone.com.br:80/15nprr/u5634s/303822.ts
-#EXTINF:-1,PT: ELEVEN SPORTS 4 [M]
-http://152-233-46-207.user.veloxzone.com.br:80/15nprr/u5634s/303821.ts
-#EXTINF:-1,PT: ELEVEN SPORTS 5 [M]
-http://152-233-46-207.user.veloxzone.com.br:80/15nprr/u5634s/303820.ts
-
-
