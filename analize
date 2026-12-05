@@ -1,27 +1,4 @@
 #EXTM3U
-#EXTINF:-1, ===plate===
-#EXTINF:-1,SportTV 1 Full HD
-http://teoplatinum.com:8080/play/Hjm6MR8s-E2ZHSEKeAW4_foVUQ-PTjGo9TVxnauYncg
-#EXTINF:-1,SportTV 2 Full HD
-http://teoplatinum.com:8080/play/Hjm6MR8s-E2ZHSEKeAW4_btUrONExlpDrJXbJqYkZuo
-#EXTINF:-1,SportTV 3 Full HD
-http://teoplatinum.com:8080/play/Hjm6MR8s-E2ZHSEKeAW4_cjfwBBoj8a2nTP2WQHd0Xs
-#EXTINF:-1,SportTV 4 Full HD
-http://teoplatinum.com:8080/play/Hjm6MR8s-E2ZHSEKeAW4_exySJAIJ1N-JCxaL2eq074
-#EXTINF:-1,SportTV 5 Full HD
-http://teoplatinum.com:8080/play/Hjm6MR8s-E2ZHSEKeAW4_YuTqyT05Z2AbbKcegKriPQ
-#EXTINF:-1,BTV Full HD
-http://teoplatinum.com:8080/play/Hjm6MR8s-E2ZHSEKeAW4_beUGKwREpkimIN97Mc_y8E
-#EXTINF:-1,DAZN 1 Full HD
-http://teoplatinum.com:8080/play/Hjm6MR8s-E2ZHSEKeAW4_QBXgM6xqZf3HCF-X5fPuFpw2tZdW-wj1Of5m4xhUoB_
-#EXTINF:-1,DAZN 2 Full HD
-http://teoplatinum.com:8080/play/Hjm6MR8s-E2ZHSEKeAW4_aFJZyzNHXaktQwFd_tjQ8bV5N5pJrq8uCxKk_PBYXa3
-#EXTINF:-1,DAZN 3 Full HD
-http://teoplatinum.com:8080/play/Hjm6MR8s-E2ZHSEKeAW4_WOBCQHowwiJLMRsWaIFYwP2XNCSswiryCRfdL8LNRmQ
-#EXTINF:-1,DAZN 4 Full HD
-http://teoplatinum.com:8080/play/Hjm6MR8s-E2ZHSEKeAW4_fxGbt7XdRu0FPfccp6YoheDJZKFRrzi90UP1IGAcscB
-#EXTINF:-1,DAZN 5 Full HD
-http://teoplatinum.com:8080/play/Hjm6MR8s-E2ZHSEKeAW4_aAEbyGoYlOQMUBvdbcJPA6-1Hgi10qvLtVnNKrQAQsv
 
 #EXTINF:-1, ===dogs===
 #EXTINF:-1,PT - SPORT TV 1 FHD
@@ -76,51 +53,49 @@ http://teoplatinum.com:8080/BrunoSantos/3CYnIGWv4p/1901
 #EXTINF:-1 tvg-id="DAZN5.pt" tvg-name="DAZN 5 Full HD" tvg-logo="http://teoplatinum.com:8080/images/w8D4zqU95igiKpSr4oV5iLM6AofEnsKBiUocpDwGRC65wm_vHuWgD6OBaadDv-PCd54YP4S0PF-pIkopt8Wpg6NQAi9csQxvwM21slwrtCM.png" group-title="PT",DAZN 5 Full HD
 http://teoplatinum.com:8080/BrunoSantos/3CYnIGWv4p/1902
 
-#EXTINF:-1, ===extra===
-#EXTINF:-1 tvg-id="" tvg-name="PT (VF) SPORTTV 1" tvg-logo="" group-title="PT",PT (VF) SPORTTV 1
-http://superjal.xyz/live/MAG9RKQGE4/d4T9k39BZ0/1436340.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Sport  TV 1" tvg-logo="https://i.ibb.co/7dk6qTMt/sport-tv-1-pt.png" group-title="VIP · SPORTS EUROPA",Sport  TV 1
-http://tvbu.live:8080/rHn2TaKDYX/tHk34!wDZ!/431753
-#EXTINF:-1, ===Cord===
-#EXTINF:-1 tvg-id="" tvg-name="PT (VF) SPORTTV 1" tvg-logo="" group-title="PT",PT (VF) SPORTTV 1
-http://cord-cutter.net:8080/tGgEffq44Q/tnJQXbR5Rt/266568
-#EXTINF:-1 tvg-id="" tvg-name="PT (VF) SportTV 2" tvg-logo="" group-title="PT",PT (VF) SportTV 2
-http://cord-cutter.net:8080/tGgEffq44Q/tnJQXbR5Rt/266567
-#EXTINF:-1 tvg-id="" tvg-name="PT (VF) Sport TV 3" tvg-logo="" group-title="PT",PT (VF) Sport TV 3
-http://cord-cutter.net:8080/tGgEffq44Q/tnJQXbR5Rt/266561
-#EXTINF:-1 tvg-id="" tvg-name="PT (VF) Sport TV 4" tvg-logo="" group-title="PT",PT (VF) Sport TV 4
-http://cord-cutter.net:8080/tGgEffq44Q/tnJQXbR5Rt/266560
-#EXTINF:-1 tvg-id="" tvg-name="PT (VF) Sport TV 5" tvg-logo="" group-title="PT",PT (VF) Sport TV 5
-http://cord-cutter.net:8080/tGgEffq44Q/tnJQXbR5Rt/266559
-#EXTINF:-1 tvg-id="" tvg-name="PT (VF) Dazn 1" tvg-logo="" group-title="PT",PT (VF) Dazn 1
-http://cord-cutter.net:8080/tGgEffq44Q/tnJQXbR5Rt/266566
-#EXTINF:-1 tvg-id="" tvg-name="PT (VF) Dazn 2" tvg-logo="" group-title="PT",PT (VF) Dazn 2
-http://cord-cutter.net:8080/tGgEffq44Q/tnJQXbR5Rt/266565
-#EXTINF:-1 tvg-id="" tvg-name="PT (VF) Dazn 3" tvg-logo="" group-title="PT",PT (VF) Dazn 3
-http://cord-cutter.net:8080/tGgEffq44Q/tnJQXbR5Rt/266564
-#EXTINF:-1 tvg-id="" tvg-name="PT (VF) Dazn 4" tvg-logo="" group-title="PT",PT (VF) Dazn 4
-http://cord-cutter.net:8080/tGgEffq44Q/tnJQXbR5Rt/266563
-#EXTINF:-1 tvg-id="" tvg-name="PT (VF) Dazn 5" tvg-logo="" group-title="PT",PT (VF) Dazn 5
-http://cord-cutter.net:8080/tGgEffq44Q/tnJQXbR5Rt/266562
-#EXTINF:-1 tvg-id="" tvg-name="PT (VF) Benfica TV" tvg-logo="" group-title="PT",PT (VF) Benfica TV
-http://cord-cutter.net:8080/tGgEffq44Q/tnJQXbR5Rt/266633
+
 
 
 
 #EXTINF:-1, ===netromag===
-#EXTINF:-1 tvg-id="SportTV5.pt" tvg-name="Sport TV 5" tvg-logo="https://raw.githubusercontent.com/StefanSilva91/iptv-logos/main/SPORT_TV_5.png" group-title="Desporto",Sport TV 5 [HD] [C]
-http://netromag.com/live/BXM799M/A8J4TUP/1054413.ts
-#EXTINF:-1 tvg-id="SportTV5.pt" tvg-name="Sport TV 5" tvg-logo="https://raw.githubusercontent.com/StefanSilva91/iptv-logos/main/SPORT_TV_5.png" group-title="Desporto",Sport TV 5 [HD] [C]
-http://netromag.com/live/BXM799M/A8J4TUP/764064.ts
-#EXTINF:-1 tvg-id="BenficaTV.pt" tvg-name="Benfica TV" tvg-logo="https://raw.githubusercontent.com/StefanSilva91/iptv-logos/main/BTV.png" group-title="Desporto",Benfica TV [HD] [C]
-http://netromag.com/live/BXM799M/A8J4TUP/68416.ts
-#EXTINF:-1 tvg-id="DAZN3.pt" tvg-name="DAZN 3" tvg-logo="https://raw.githubusercontent.com/StefanSilva91/iptv-logos/main/DAZN_3.png" group-title="Desporto",DAZN 3 [HD] [C]
-http://netromag.com/live/BXM799M/A8J4TUP/942696.ts
-#EXTINF:-1 tvg-id="DAZN4.pt" tvg-name="DAZN 4" tvg-logo="https://raw.githubusercontent.com/StefanSilva91/iptv-logos/main/DAZN_4.png" group-title="Desporto",DAZN 4 [HD] [C]
-http://netromag.com/live/BXM799M/A8J4TUP/942697.ts
-#EXTINF:-1 tvg-id="SportTV4.pt" tvg-name="Sport TV 4" tvg-logo="https://raw.githubusercontent.com/StefanSilva91/iptv-logos/main/SPORT_TV_4.png" group-title="Desporto",Sport TV 4 [FHD] [C+]
-http://netromag.com/live/BXM799M/A8J4TUP/764062.ts
-
+#EXTINF:-1 tvg-id="sporttv1.pt" tvg-name="PT - SPORT TV 1 FHD" tvg-logo="https://go4.pw/EUROPE/PORTUGAL/SPORTTV-1.png" group-title="PT",PT - SPORT TV 1 FHD
+http://netromag.com/BXM799M/A8J4TUP/1030794
+#EXTINF:-1 tvg-id="sporttv1.pt" tvg-name="PT - SPORT TV 1 HD" tvg-logo="https://go4.pw/EUROPE/PORTUGAL/SPORTTV-1.png" group-title="PT",PT - SPORT TV 1 HD
+http://netromag.com/BXM799M/A8J4TUP/68419
+#EXTINF:-1 tvg-id="sporttv2.pt" tvg-name="PT - SPORT TV 2 FHD" tvg-logo="https://go4.pw/EUROPE/PORTUGAL/SPORTTV-1.png" group-title="PT",PT - SPORT TV 2 FHD
+http://netromag.com/BXM799M/A8J4TUP/764059
+#EXTINF:-1 tvg-id="sporttv2.pt" tvg-name="PT - SPORT TV 2 HD" tvg-logo="https://go4.pw/EUROPE/PORTUGAL/SPORTTV-1.png" group-title="PT",PT - SPORT TV 2 HD
+http://netromag.com/BXM799M/A8J4TUP/68418
+#EXTINF:-1 tvg-id="sporttv3.pt" tvg-name="PT - SPORT TV 3 FHD" tvg-logo="https://go4.pw/EUROPE/PORTUGAL/SPORTTV-1.png" group-title="PT",PT - SPORT TV 3 FHD
+http://netromag.com/BXM799M/A8J4TUP/68422
+#EXTINF:-1 tvg-id="sporttv4.pt" tvg-name="PT - SPORT TV 4 FHD" tvg-logo="https://go4.pw/EUROPE/PORTUGAL/SPORTTV-1.png" group-title="PT",PT - SPORT TV 4 FHD
+http://netromag.com/BXM799M/A8J4TUP/764062
+#EXTINF:-1 tvg-id="sporttv5.pt" tvg-name="PT - SPORT TV 5 FHD" tvg-logo="https://go4.pw/EUROPE/PORTUGAL/SPORTTV-1.png" group-title="PT",PT - SPORT TV 5 FHD
+http://netromag.com/BXM799M/A8J4TUP/764064
+#EXTINF:-1 tvg-id="benficatv.pt" tvg-name="PT - LATIN BENFICA TV FHD" tvg-logo="https://go4.pw/EUROPE/PORTUGAL/ben.png" group-title="PT",PT - LATIN BENFICA TV FHD
+http://netromag.com/BXM799M/A8J4TUP/335646
+#EXTINF:-1 tvg-id="benficatv.pt" tvg-name="PT - BENFICA TV HD" tvg-logo="https://go4.pw/EUROPE/PORTUGAL/ben.png" group-title="PT",PT - BENFICA TV HD
+http://netromag.com/BXM799M/A8J4TUP/68416
+#EXTINF:-1 tvg-id="elevensports1.pt" tvg-name="PT - DAZN 1 FHD" tvg-logo="https://go4.pw/FRANCE/DAZN.png" group-title="PT",PT - DAZN 1 FHD
+http://netromag.com/BXM799M/A8J4TUP/763969
+#EXTINF:-1 tvg-id="elevensports2.pt" tvg-name="PT - DAZN 2 FHD" tvg-logo="https://go4.pw/FRANCE/DAZN.png" group-title="PT",PT - DAZN 2 FHD
+http://netromag.com/BXM799M/A8J4TUP/763971
+#EXTINF:-1 tvg-id="elevensports3.pt" tvg-name="PT - DAZN 3 FHD" tvg-logo="https://go4.pw/FRANCE/DAZN.png" group-title="PT",PT - DAZN 3 FHD
+http://netromag.com/BXM799M/A8J4TUP/763973
+#EXTINF:-1 tvg-id="elevensports4.pt" tvg-name="PT - DAZN 4 FHD" tvg-logo="https://go4.pw/FRANCE/DAZN.png" group-title="PT",PT - DAZN 4 FHD
+http://netromag.com/BXM799M/A8J4TUP/763975
+#EXTINF:-1 tvg-id="elevensports5.pt" tvg-name="PT - DAZN 5 FHD" tvg-logo="https://go4.pw/FRANCE/DAZN.png" group-title="PT",PT - DAZN 5 FHD
+http://netromag.com/BXM799M/A8J4TUP/763977
+#EXTINF:-1 tvg-id="elevensports1.pt" tvg-name="PT - ELEVEN SPORTS 1 HD " tvg-logo="https://go4.pw/EUROPE/PORTUGAL/eleven.png" group-title="PT",PT - ELEVEN SPORTS 1 HD 
+http://netromag.com/BXM799M/A8J4TUP/151547
+#EXTINF:-1 tvg-id="elevensports2.pt" tvg-name="PT - ELEVEN SPORTS 2 HD " tvg-logo="https://go4.pw/EUROPE/PORTUGAL/eleven.png" group-title="PT",PT - ELEVEN SPORTS 2 HD 
+http://netromag.com/BXM799M/A8J4TUP/68307
+#EXTINF:-1 tvg-id="elevensports3.pt" tvg-name="PT -  ELEVEN SPORTS 3 HD" tvg-logo="https://go4.pw/EUROPE/PORTUGAL/eleven.png" group-title="PT",PT -  ELEVEN SPORTS 3 HD
+http://netromag.com/BXM799M/A8J4TUP/1030810
+#EXTINF:-1 tvg-id="elevensports4.pt" tvg-name="PT - ELEVEN SPORTS 4 UHD" tvg-logo="https://go4.pw/EUROPE/PORTUGAL/eleven.png" group-title="PT",PT - ELEVEN SPORTS 4 UHD
+http://netromag.com/BXM799M/A8J4TUP/1030813
+#EXTINF:-1 tvg-id="elevensports5.pt" tvg-name="PT - ELEVEN SPORTS 5 UHD" tvg-logo="https://go4.pw/EUROPE/PORTUGAL/eleven.png" group-title="PT",PT - ELEVEN SPORTS 5 UHD
+http://netromag.com/BXM799M/A8J4TUP/1030815
 
 
 #EXTINF:-1, ===== Ghos =======
@@ -128,27 +103,8 @@ http://netromag.com/live/BXM799M/A8J4TUP/764062.ts
 #EXTINF:-1, ===VAIS VER===
 
 #EXTINF:-1,SPORT TV 1 ᶠʰᵈ
-http://vaisver.club:8080/live/nunoposh/7ekYxXDCX6uR/172.ts
-#EXTINF:-1,SPORT TV 2 ᶠʰᵈ
-http://vaisver.club:8080/live/nunoposh/7ekYxXDCX6uR/178.ts
-#EXTINF:-1,SPORT TV 3 ᶠʰᵈ
-http://vaisver.club:8080/live/nunoposh/7ekYxXDCX6uR/184.ts
-#EXTINF:-1,SPORT TV 4 FHD
-http://vaisver.club:8080/live/nunoposh/7ekYxXDCX6uR/102410.ts
-#EXTINF:-1,SPORT TV 5 ᶠʰᵈ
-http://vaisver.club:8080/live/nunoposh/7ekYxXDCX6uR/191.ts
-#EXTINF:-1,DAZN 1 ᶠʰᵈ
-http://vaisver.club:8080/live/nunoposh/7ekYxXDCX6uR/195.ts
-#EXTINF:-1,DAZN 2 ᶠʰᵈ
-http://vaisver.club:8080/live/nunoposh/7ekYxXDCX6uR/201.ts
-#EXTINF:-1,DAZN 3 ᶠʰᵈ
-http://vaisver.club:8080/live/nunoposh/7ekYxXDCX6uR/207.ts
-#EXTINF:-1,DAZN 4 ᶠʰᵈ
-http://vaisver.club:8080/live/nunoposh/7ekYxXDCX6uR/211.ts
-#EXTINF:-1,DAZN 5 ᶠʰᵈ
-http://vaisver.club:8080/live/nunoposh/7ekYxXDCX6uR/214.ts
-#EXTINF:-1,BENFICA TV ᶠʰᵈ
-http://vaisver.club:8080/live/nunoposh/7ekYxXDCX6uR/221.ts
+#EXTINF:-1 tvg-id="" tvg-name="PT (VF) Benfica TV" tvg-logo="" group-title="PT",PT (VF) Benfica TV
+http://cord-cutter.net:8080/tGgEffq44Q/tnJQXbR5Rt/266633
 
 
 
@@ -179,34 +135,6 @@ http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUS
 http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/9535.ts
 #EXTINF:-1 tvg-id="" tvg-name="PT | SPORT TV 5ⓧ HD HEVC" tvg-logo="http://platinumxmedia.xyz/images/logos/sport-tv-5-pt.png" group-title="|PT| DESPORTO",PT | SPORT TV 5ⓧ HD HEVC
 http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/74094.ts
-
-
-
-
-#EXTINF:-1, ===dikomag===
-#EXTINF:-1 tvg-id="BenficaTV.pt" tvg-name="BTV 1 FHD" tvg-logo="https://raw.githubusercontent.com/StefanSilva91/iptv-logos/main/BTV.png" group-title="Desporto",BTV 1 FHD
-http://mjidiptv.com:1997/dikomag/12344321/51621
-#EXTINF:-1 tvg-id="" tvg-name="|PT| DAZN SPORT 1 HD" tvg-logo="" group-title="PT",|PT| DAZN SPORT 1 HD
-http://mjidiptv.com:1997/dikomag/12344321/20228
-#EXTINF:-1 tvg-id="" tvg-name="|PT| DAZN SPORT 2 HD" tvg-logo="" group-title="PT",|PT| DAZN SPORT 2 HD
-http://mjidiptv.com:1997/dikomag/12344321/20227
-#EXTINF:-1 tvg-id="" tvg-name="|PT| DAZN SPORT 3 HD" tvg-logo="" group-title="PT",|PT| DAZN SPORT 3 HD
-http://mjidiptv.com:1997/dikomag/12344321/20226
-#EXTINF:-1 tvg-id="" tvg-name="|PT| DAZN SPORT 4 HD" tvg-logo="" group-title="PT",|PT| DAZN SPORT 4 HD
-http://mjidiptv.com:1997/dikomag/12344321/20225
-#EXTINF:-1 tvg-id="" tvg-name="|PT| DAZN SPORT 5 HD" tvg-logo="" group-title="PT",|PT| DAZN SPORT 5 HD
-http://mjidiptv.com:1997/dikomag/12344321/20224
-#EXTINF:-1 tvg-id="SportTV 1 PT" tvg-name="|PT| SPORT TV 1 HD" tvg-logo="http://silvertv.net:1997/images/PORTUGAL/SportTV1.pt.png" group-title="PT",|PT| SPORT TV 1 HD
-http://mjidiptv.com:1997/dikomag/12344321/6415
-#EXTINF:-1 tvg-id="SportTV 2 PT" tvg-name="|PT| SPORT TV 2 HD" tvg-logo="http://silvertv.net:1997/images/PORTUGAL/SportTV2.pt.png" group-title="PT",|PT| SPORT TV 2 HD
-http://mjidiptv.com:1997/dikomag/12344321/6413
-#EXTINF:-1 tvg-id="SportTV 3 PT" tvg-name="|PT| SPORT TV 3 HD" tvg-logo="http://silvertv.net:1997/images/PORTUGAL/SportTV3.pt.png" group-title="PT",|PT| SPORT TV 3 HD
-http://mjidiptv.com:1997/dikomag/12344321/6411
-#EXTINF:-1 tvg-id="SportTV 4 PT" tvg-name="|PT| SPORT TV 4 HD" tvg-logo="http://silvertv.net:1997/images/PORTUGAL/SportTV4.pt.png" group-title="PT",|PT| SPORT TV 4 HD
-http://mjidiptv.com:1997/dikomag/12344321/6409
-#EXTINF:-1 tvg-id="SportTV 5 PT" tvg-name="|PT| SPORT TV 5 HD" tvg-logo="http://silvertv.net:1997/images/PORTUGAL/SportTV1.pt.png" group-title="PT",|PT| SPORT TV 5 HD
-http://mjidiptv.com:1997/dikomag/12344321/6407
-
 
 #EXTINF:-1, ===Ott===
 #EXTINF:-1 tvg-id="SportTV1.pt" tvg-name="Sport TV 1 HD" tvg-logo="https://raw.githubusercontent.com/StefanSilva91/iptv-logos/main/SPORT_TV_1.png" group-title="Desporto",Sport TV 1 [HD] [D]
