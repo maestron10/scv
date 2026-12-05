@@ -24,37 +24,6 @@ http://2057.dgpls.net:2082/330054759576306/476888/123416
 #EXTINF:-1,PT - DAZN 5 FHD
 http://2057.dgpls.net:2082/330054759576306/476888/123412
 
-#EXTINF:-1, ===Tv do Costa===
-#
-#EXTINF:-1, ==Allprod==
-
-#EXTINF:-1, ===Teo===
-
-#EXTINF:-1 tvg-id="sporttv1.pt" tvg-name="SportTV 1 Full HD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/a2/Sporttv-1.svg/revision/latest/scale-to-width-down/300?cb=20231020154416" group-title="PT",SportTV 1 Full HD
-http://teoplatinum.com:8080/BrunoSantos/3CYnIGWv4p/34
-#EXTINF:-1 tvg-id="SPORT.TV2.HD.pt" tvg-name="SportTV 2 Full HD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/1/17/Sporttv-2.svg/revision/latest/scale-to-width-down/300?cb=20231020154516" group-title="PT",SportTV 2 Full HD
-http://teoplatinum.com:8080/BrunoSantos/3CYnIGWv4p/431
-#EXTINF:-1 tvg-id="sporttv3.pt" tvg-name="SportTV 3 Full HD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/5/55/Sporttv-3.svg/revision/latest/scale-to-width-down/300?cb=20231020154659" group-title="PT",SportTV 3 Full HD
-http://teoplatinum.com:8080/BrunoSantos/3CYnIGWv4p/430
-#EXTINF:-1 tvg-id="SPORT.TV4.HD.pt" tvg-name="SportTV 4 Full HD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/a4/Sporttv-4.svg/revision/latest/scale-to-width-down/300?cb=20231020155940" group-title="PT",SportTV 4 Full HD
-http://teoplatinum.com:8080/BrunoSantos/3CYnIGWv4p/429
-#EXTINF:-1 tvg-id="SPORT.TV5.HD.pt" tvg-name="SportTV 5 Full HD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/d/d0/Sporttv-5.svg/revision/latest/scale-to-width-down/300?cb=20231020160018" group-title="PT",SportTV 5 Full HD
-http://teoplatinum.com:8080/BrunoSantos/3CYnIGWv4p/428
-#EXTINF:-1 tvg-id="BTV1.HD.pt" tvg-name="BTV Full HD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/3/35/BTV_2014_SVG.svg/revision/latest/scale-to-width-down/300?cb=20230117131717" group-title="PT",BTV Full HD
-http://teoplatinum.com:8080/BrunoSantos/3CYnIGWv4p/40
-#EXTINF:-1 tvg-id="DAZN.1.pt" tvg-name="DAZN 1 Full HD" tvg-logo="http://teoplatinum.com:8080/images/pvMHwnP6QWnpZiNM0bovLDLaERVV8Hp4-1PmhhA3aMIMmxtUaaU0TfcylxI4FxLmVdpMosJzyQzFDZuYSLuGD83Uj_KYeVzgQk6RxmTSM4Y.png" group-title="PT",DAZN 1 Full HD
-http://teoplatinum.com:8080/BrunoSantos/3CYnIGWv4p/1895
-#EXTINF:-1 tvg-id="DAZN.2.pt" tvg-name="DAZN 2 Full HD" tvg-logo="http://teoplatinum.com:8080/images/UPATnYA7gO4YvOU2Vqt04BRNbN140z9QDbUQASVR8yjmRXe2dES3IW0FJ3J5kB7WM1I6R37rLzpQSa4jjZk52i5ceqXuwKPgJVefF9eakRc.png" group-title="PT",DAZN 2 Full HD
-http://teoplatinum.com:8080/BrunoSantos/3CYnIGWv4p/1896
-#EXTINF:-1 tvg-id="DAZN.3.pt" tvg-name="DAZN 3 Full HD" tvg-logo="http://teoplatinum.com:8080/images/1XBB2jE3Ji1sJrf7aZVVNAcIoNV-bQ4nAY1Ivx07_-CHf2Id3FiQZL3rcLSIEXDtW7WP4ByguABS8Sl-8COoo1sRIkSTwasK8xv_2ca8Y9c.png" group-title="PT",DAZN 3 Full HD
-http://teoplatinum.com:8080/BrunoSantos/3CYnIGWv4p/1900
-#EXTINF:-1 tvg-id="DAZN4.pt" tvg-name="DAZN 4 Full HD" tvg-logo="http://teoplatinum.com:8080/images/1kv9j6ZXEws4aOiaCtYSaOz0EjYTsaoyKwsazC9bskL0-hXP-7knJBen1itRmlRhLA-PW_lYTGraS6ti1DPR8K4vKO0fUajcTIylYMvsK_U.png" group-title="PT",DAZN 4 Full HD
-http://teoplatinum.com:8080/BrunoSantos/3CYnIGWv4p/1901
-#EXTINF:-1 tvg-id="DAZN5.pt" tvg-name="DAZN 5 Full HD" tvg-logo="http://teoplatinum.com:8080/images/w8D4zqU95igiKpSr4oV5iLM6AofEnsKBiUocpDwGRC65wm_vHuWgD6OBaadDv-PCd54YP4S0PF-pIkopt8Wpg6NQAi9csQxvwM21slwrtCM.png" group-title="PT",DAZN 5 Full HD
-http://teoplatinum.com:8080/BrunoSantos/3CYnIGWv4p/1902
-
-
-
 
 
 #EXTINF:-1, ===netromag===
@@ -99,13 +68,6 @@ http://netromag.com/BXM799M/A8J4TUP/1030815
 
 
 #EXTINF:-1, ===== Ghos =======
-
-#EXTINF:-1, ===VAIS VER===
-
-#EXTINF:-1,SPORT TV 1 ᶠʰᵈ
-#EXTINF:-1 tvg-id="" tvg-name="PT (VF) Benfica TV" tvg-logo="" group-title="PT",PT (VF) Benfica TV
-http://cord-cutter.net:8080/tGgEffq44Q/tnJQXbR5Rt/266633
-
 
 
 #EXTINF:-1, ===Platinum===
