@@ -52,6 +52,7 @@ http://plus-smartv.com:2086/didem1201/ka34ab91/444558
 http://plus-smartv.com:2086/didem1201/ka34ab91/444559
 #EXTINF:-1 tvg-id="" tvg-name="PT: DAZN 5" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-09/c5409550875e0e1b4d38c0167efbf339.png" group-title="PT",PT: DAZN 5
 http://plus-smartv.com:2086/didem1201/ka34ab91/444560
+
 #EXTINF:-1, ===Yoyo===
 #EXTINF:-1 tvg-id="SportTV1.pt" tvg-name="PT - SPORT TV 1 UHD" tvg-logo="http://103.176.90.154/picons/logos/PORTUGANEW/SPORTTV1.png" group-title="PT",PT - SPORT TV 1 UHD
 http://yo-yo.sbs/live/6fd271f9b2/0678c1351e26/250585.ts
@@ -77,4 +78,15 @@ http://yo-yo.sbs/live/6fd271f9b2/0678c1351e26/250638.ts
 http://yo-yo.sbs/live/6fd271f9b2/0678c1351e26/652403.ts
 #EXTINF:-1 tvg-id="pt.BTV1" tvg-name="PT - BTV UHD" tvg-logo="http://103.176.90.154/picons/logos/PORTUGANEW/BTV.png" group-title="PT",PT - BTV UHD
 http://yo-yo.sbs/live/6fd271f9b2/0678c1351e26/250658.ts
+
+
+#EXTINF:-1, ===varios===
+EXTINF:-1 tvg-id="SportTV1.pt" tvg-name="PT - SPORT TV 1 UHD" tvg-logo="http://103.176.90.154/picons/logos/PORTUGANEW/SPORTTV1.png" group-title="PT",PT - SPORT TV 1 UHD
+http://line.golden-plus.xyz/live/fc678bb5dc/4454f65a00f5/250585.ts
+#EXTINF:-1 tvg-id="SportTV5.pt" tvg-name="PT - SPORT TV 5 UHD" tvg-logo="http://103.176.90.154/picons/logos/PORTUGANEW/SPORTTV5.png" group-title="PT",PT - SPORT TV 5 UHD
+http://line.golden-plus.xyz/live/fc678bb5dc/4454f65a00f5/250581.ts
+#EXTINF:-1 tvg-id="pt.BTV1" tvg-name="PT - BTV UHD" tvg-logo="http://103.176.90.154/picons/logos/PORTUGANEW/BTV.png" group-title="PT",PT - BTV UHD
+http://line.golden-plus.xyz/live/fc678bb5dc/4454f65a00f5/250658.ts
+#EXTINF:-1 tvg-id="ElevenSports1.pt" tvg-name="PT - DAZN 1 UHD" tvg-logo="http://103.176.90.154/picons/logos/PPV/DAZN.png" group-title="PT",PT - DAZN 1 UHD
+http://line.golden-plus.xyz/live/fc678bb5dc/4454f65a00f5/250642.ts
 
