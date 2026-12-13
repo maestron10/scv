@@ -1,33 +1,29 @@
 #EXTM3U
 #EXTINF:-1, ===VCA===
-#EXTINF:-1,PT - BTV UHD
-http://vca.easy747.com:80/611252637172868/6334288587/1030818
-#EXTINF:-1,PT - BTV FHD
-http://vca.easy747.com:80/611252637172868/6334288587/763939
-#EXTINF:-1,PT - SPORT TV 1 FHD
-http://vca.easy747.com:80/611252637172868/6334288587/1030794
-#EXTINF:-1,PT - SPORT TV 2 FHD
-http://vca.easy747.com:80/611252637172868/6334288587/764059
-#EXTINF:-1,PT - SPORT TV 3 FHD
-http://vca.easy747.com:80/611252637172868/6334288587/68422
-#EXTINF:-1,PT - SPORT TV 4 FHD
-http://vca.easy747.com:80/611252637172868/6334288587/764062
-#EXTINF:-1,PT - SPORT TV 5 FHD
-http://vca.easy747.com:80/611252637172868/6334288587/764064
-#EXTINF:-1,PT -  SPORT TV 5 HD
-http://vca.easy747.com:80/611252637172868/6334288587/1054413
-#EXTINF:-1,PT - BENFICA TV HD
-http://vca.easy747.com:80/611252637172868/6334288587/68416
-#EXTINF:-1,PT - DAZN 1 FHD
-http://vca.easy747.com:80/611252637172868/6334288587/763969
-#EXTINF:-1,PT - DAZN 2 FHD
-http://vca.easy747.com:80/611252637172868/6334288587/763971
-#EXTINF:-1,PT - DAZN 3 FHD
-http://vca.easy747.com:80/611252637172868/6334288587/763973
-#EXTINF:-1,PT - DAZN 4 FHD
-http://vca.easy747.com:80/611252637172868/6334288587/763975
-#EXTINF:-1,PT - DAZN 5 FHD
-http://vca.easy747.com:80/611252637172868/6334288587/763977
+#EXTINF:-1 tvg-id="" tvg-name="PT SPORT TV 5 HD" tvg-logo="https://static.realiptv.to/snapshots/839.jpg" group-title="PT",PT SPORT TV 5 HD
+http://s.rocketdns.info:8080/live/@9f3b5pn9v/4228797582/839.ts
+#EXTINF:-1 tvg-id="" tvg-name="PT SPORT TV 4 HD" tvg-logo="https://static.realiptv.to/snapshots/842.jpg" group-title="PT",PT SPORT TV 4 HD
+http://s.rocketdns.info:8080/live/@9f3b5pn9v/4228797582/842.ts
+#EXTINF:-1 tvg-id="" tvg-name="PT SPORT TV 3 HD" tvg-logo="https://static.realiptv.to/snapshots/844.jpg" group-title="PT",PT SPORT TV 3 HD
+http://s.rocketdns.info:8080/live/@9f3b5pn9v/4228797582/844.ts
+#EXTINF:-1 tvg-id="" tvg-name="PT SPORT TV 2 HD" tvg-logo="https://static.realiptv.to/snapshots/846.jpg" group-title="PT",PT SPORT TV 2 HD
+http://s.rocketdns.info:8080/live/@9f3b5pn9v/4228797582/846.ts
+#EXTINF:-1 tvg-id="" tvg-name="PT SPORT TV 1 HD" tvg-logo="https://static.realiptv.to/snapshots/848.jpg" group-title="PT",PT SPORT TV 1 HD
+http://s.rocketdns.info:8080/live/@9f3b5pn9v/4228797582/848.ts
+#EXTINF:-1 tvg-id="" tvg-name="PT BENFICA TV 1 HD" tvg-logo="https://static.realiptv.to/snapshots/952.jpg" group-title="PT",PT BENFICA TV 1 HD
+http://s.rocketdns.info:8080/live/@9f3b5pn9v/4228797582/952.ts
+#EXTINF:-1 tvg-id="" tvg-name="PT ELEVEN SPORTS 5 HD" tvg-logo="https://static.realiptv.to/snapshots/917.jpg" group-title="PT",PT ELEVEN SPORTS 5 HD
+http://s.rocketdns.info:8080/live/@9f3b5pn9v/4228797582/917.ts
+#EXTINF:-1 tvg-id="" tvg-name="PT ELEVEN SPORTS 4 HD" tvg-logo="https://static.realiptv.to/snapshots/919.jpg" group-title="PT",PT ELEVEN SPORTS 4 HD
+http://s.rocketdns.info:8080/live/@9f3b5pn9v/4228797582/919.ts
+#EXTINF:-1 tvg-id="" tvg-name="PT ELEVEN SPORTS 3 HD" tvg-logo="https://static.realiptv.to/snapshots/921.jpg" group-title="PT",PT ELEVEN SPORTS 3 HD
+http://s.rocketdns.info:8080/live/@9f3b5pn9v/4228797582/921.ts
+#EXTINF:-1 tvg-id="" tvg-name="PT ELEVEN SPORTS 2 HD" tvg-logo="https://static.realiptv.to/snapshots/923.jpg" group-title="PT",PT ELEVEN SPORTS 2 HD
+http://s.rocketdns.info:8080/live/@9f3b5pn9v/4228797582/923.ts
+#EXTINF:-1 tvg-id="" tvg-name="PT ELEVEN SPORTS 1 HD" tvg-logo="https://static.realiptv.to/snapshots/925.jpg" group-title="PT",PT ELEVEN SPORTS 1 HD
+http://s.rocketdns.info:8080/live/@9f3b5pn9v/4228797582/925.ts
+
+
 
 #EXTINF:-1, ===Plus===
 #EXTINF:-1 tvg-id="" tvg-name="PT: SPORT TV 1" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-07/10be017cdc71bdd0663e43b50d2926b6.png" group-title="PT",PT: SPORT TV 1
