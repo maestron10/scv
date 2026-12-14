@@ -85,4 +85,32 @@ http://line.golden-plus.xyz/live/fc678bb5dc/4454f65a00f5/250581.ts
 http://line.golden-plus.xyz/live/fc678bb5dc/4454f65a00f5/250658.ts
 #EXTINF:-1 tvg-id="ElevenSports1.pt" tvg-name="PT - DAZN 1 UHD" tvg-logo="http://103.176.90.154/picons/logos/PPV/DAZN.png" group-title="PT",PT - DAZN 1 UHD
 http://line.golden-plus.xyz/live/fc678bb5dc/4454f65a00f5/250642.ts
+#EXTINF:-1, ===ninha===
+
+#EXTINF:-1 tvg-id="SPORTTV1.pt" tvg-name="Sport TV 01 FHD" tvg-logo="http://top-logos.xyz/pt/sportv1.png" group-title="PT",Sport TV 01 FHD
+http://minhamelhordns.vip:80/62293950/29431157/2341262
+#EXTINF:-1 tvg-id="SPORTTV2.pt" tvg-name="Sport TV 02 FHD" tvg-logo="http://top-logos.xyz/pt/sportv2.png" group-title="PT",Sport TV 02 FHD
+http://minhamelhordns.vip:80/62293950/29431157/2341264
+#EXTINF:-1 tvg-id="SPORTTV3.pt" tvg-name="Sport TV 03 FHD" tvg-logo="http://top-logos.xyz/pt/sportv3.png" group-title="PT",Sport TV 03 FHD
+http://minhamelhordns.vip:80/62293950/29431157/2341266
+#EXTINF:-1 tvg-id="SPORTTV4.pt" tvg-name="Sport TV 04 FHD" tvg-logo="http://top-logos.xyz/pt/sportv4.png" group-title="PT",Sport TV 04 FHD
+http://minhamelhordns.vip:80/62293950/29431157/2341268
+#EXTINF:-1 tvg-id="SPORTTV5.pt" tvg-name="Sport TV 05 FHD" tvg-logo="http://top-logos.xyz/pt/sportv5.png" group-title="PT",Sport TV 05 FHD
+http://minhamelhordns.vip:80/62293950/29431157/2341270
+#EXTINF:-1 tvg-id="BTV.pt" tvg-name="Btv  FHD" tvg-logo="https://i.imgur.com/LKgrMqx.png" group-title="PT",Btv  FHD
+http://minhamelhordns.vip:80/62293950/29431157/2341274
+#EXTINF:-1 tvg-id="BTV.pt" tvg-name="Btv HD" tvg-logo="http://top-logos.xyz/pt/benficatv.png" group-title="PT",Btv HD
+http://minhamelhordns.vip:80/62293950/29431157/2341275
+#EXTINF:-1 tvg-id="" tvg-name="Btv Multicâmeras" tvg-logo="https://i.imgur.com/Cn7dt9w.png" group-title="PT",Btv Multicâmeras
+http://minhamelhordns.vip:80/62293950/29431157/2341276
+#EXTINF:-1 tvg-id="DAZN1.pt" tvg-name="Dazn 01 HD" tvg-logo="http://top-logos.xyz/pt/eleven5.png" group-title="PT",Dazn 01 HD
+http://minhamelhordns.vip:80/62293950/29431157/2341279
+#EXTINF:-1 tvg-id="DAZN2.pt" tvg-name="Dazn 02 HD" tvg-logo="http://top-logos.xyz/pt/eleven5.png" group-title="PT",Dazn 02 HD
+http://minhamelhordns.vip:80/62293950/29431157/2341280
+#EXTINF:-1 tvg-id="DAZN3.pt" tvg-name="Dazn 03 HD" tvg-logo="http://top-logos.xyz/pt/eleven5.png" group-title="PT",Dazn 03 HD
+http://minhamelhordns.vip:80/62293950/29431157/2341281
+#EXTINF:-1 tvg-id="DAZN4.pt" tvg-name="Dazn 04 HD" tvg-logo="http://top-logos.xyz/pt/eleven1.png" group-title="PT",Dazn 04 HD
+http://minhamelhordns.vip:80/62293950/29431157/2341282
+#EXTINF:-1 tvg-id="DAZN5.pt" tvg-name="Dazn 05 HD" tvg-logo="http://top-logos.xyz/pt/eleven1.png" group-title="PT",Dazn 05 HD
+http://minhamelhordns.vip:80/62293950/29431157/2341283
 
