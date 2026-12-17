@@ -1,28 +1,40 @@
 #EXTM3U
-#EXTINF:-1, ===VCA===
-#EXTINF:-1 tvg-id="" tvg-name="PT SPORT TV 5 HD" tvg-logo="https://static.realiptv.to/snapshots/839.jpg" group-title="PT",PT SPORT TV 5 HD
-http://s.rocketdns.info:8080/live/@9f3b5pn9v/4228797582/839.ts
-#EXTINF:-1 tvg-id="" tvg-name="PT SPORT TV 4 HD" tvg-logo="https://static.realiptv.to/snapshots/842.jpg" group-title="PT",PT SPORT TV 4 HD
-http://s.rocketdns.info:8080/live/@9f3b5pn9v/4228797582/842.ts
-#EXTINF:-1 tvg-id="" tvg-name="PT SPORT TV 3 HD" tvg-logo="https://static.realiptv.to/snapshots/844.jpg" group-title="PT",PT SPORT TV 3 HD
-http://s.rocketdns.info:8080/live/@9f3b5pn9v/4228797582/844.ts
-#EXTINF:-1 tvg-id="" tvg-name="PT SPORT TV 2 HD" tvg-logo="https://static.realiptv.to/snapshots/846.jpg" group-title="PT",PT SPORT TV 2 HD
-http://s.rocketdns.info:8080/live/@9f3b5pn9v/4228797582/846.ts
-#EXTINF:-1 tvg-id="" tvg-name="PT SPORT TV 1 HD" tvg-logo="https://static.realiptv.to/snapshots/848.jpg" group-title="PT",PT SPORT TV 1 HD
-http://s.rocketdns.info:8080/live/@9f3b5pn9v/4228797582/848.ts
-#EXTINF:-1 tvg-id="" tvg-name="PT BENFICA TV 1 HD" tvg-logo="https://static.realiptv.to/snapshots/952.jpg" group-title="PT",PT BENFICA TV 1 HD
-http://s.rocketdns.info:8080/live/@9f3b5pn9v/4228797582/952.ts
-#EXTINF:-1 tvg-id="" tvg-name="PT ELEVEN SPORTS 5 HD" tvg-logo="https://static.realiptv.to/snapshots/917.jpg" group-title="PT",PT ELEVEN SPORTS 5 HD
-http://s.rocketdns.info:8080/live/@9f3b5pn9v/4228797582/917.ts
-#EXTINF:-1 tvg-id="" tvg-name="PT ELEVEN SPORTS 4 HD" tvg-logo="https://static.realiptv.to/snapshots/919.jpg" group-title="PT",PT ELEVEN SPORTS 4 HD
-http://s.rocketdns.info:8080/live/@9f3b5pn9v/4228797582/919.ts
-#EXTINF:-1 tvg-id="" tvg-name="PT ELEVEN SPORTS 3 HD" tvg-logo="https://static.realiptv.to/snapshots/921.jpg" group-title="PT",PT ELEVEN SPORTS 3 HD
-http://s.rocketdns.info:8080/live/@9f3b5pn9v/4228797582/921.ts
-#EXTINF:-1 tvg-id="" tvg-name="PT ELEVEN SPORTS 2 HD" tvg-logo="https://static.realiptv.to/snapshots/923.jpg" group-title="PT",PT ELEVEN SPORTS 2 HD
-http://s.rocketdns.info:8080/live/@9f3b5pn9v/4228797582/923.ts
-#EXTINF:-1 tvg-id="" tvg-name="PT ELEVEN SPORTS 1 HD" tvg-logo="https://static.realiptv.to/snapshots/925.jpg" group-title="PT",PT ELEVEN SPORTS 1 HD
-http://s.rocketdns.info:8080/live/@9f3b5pn9v/4228797582/925.ts
+#EXTINF:-1, ===netromag===
 
+#EXTINF:-1,PT - BTV UHD
+http://netromag.com:80/BXM799M/A8J4TUP/1030818
+#EXTINF:-1,PT - BTV FHD
+http://netromag.com:80/BXM799M/A8J4TUP/763939
+#EXTINF:-1,PT - BTV HD
+http://netromag.com:80/BXM799M/A8J4TUP/763941
+#EXTINF:-1,PT - SPORT TV 1 FHD
+http://netromag.com:80/BXM799M/A8J4TUP/1030794
+#EXTINF:-1,PT - SPORT TV 1 HD
+http://netromag.com:80/BXM799M/A8J4TUP/68419
+#EXTINF:-1,PT - SPORT TV 2 FHD
+http://netromag.com:80/BXM799M/A8J4TUP/764059
+#EXTINF:-1,PT - SPORT TV 3 FHD
+http://netromag.com:80/BXM799M/A8J4TUP/68422
+#EXTINF:-1,PT - SPORT TV 3 HD
+http://netromag.com:80/BXM799M/A8J4TUP/1030799
+#EXTINF:-1,PT - SPORT TV 4 FHD
+http://netromag.com:80/BXM799M/A8J4TUP/764062
+#EXTINF:-1,PT - SPORT TV 5 FHD
+http://netromag.com:80/BXM799M/A8J4TUP/764064
+#EXTINF:-1,PT - BENFICA TV HD
+http://netromag.com:80/BXM799M/A8J4TUP/68416
+#EXTINF:-1,PT - DAZN 1 FHD
+http://netromag.com:80/BXM799M/A8J4TUP/763969
+#EXTINF:-1,PT - DAZN 2 HEVC
+http://netromag.com:80/BXM799M/A8J4TUP/942695
+#EXTINF:-1,PT - DAZN 3 HEVC
+http://netromag.com:80/BXM799M/A8J4TUP/942696
+#EXTINF:-1,PT - DAZN 4 FHD
+http://netromag.com:80/BXM799M/A8J4TUP/763975
+#EXTINF:-1,PT - DAZN 5 FHD
+http://netromag.com:80/BXM799M/A8J4TUP/763977
+#EXTINF:-1,PT - DAZN 6 FHD
+http://netromag.com:80/BXM799M/A8J4TUP/763979
 
 
 #EXTINF:-1, ===Plus===
@@ -85,32 +97,7 @@ http://line.golden-plus.xyz/live/fc678bb5dc/4454f65a00f5/250581.ts
 http://line.golden-plus.xyz/live/fc678bb5dc/4454f65a00f5/250658.ts
 #EXTINF:-1 tvg-id="ElevenSports1.pt" tvg-name="PT - DAZN 1 UHD" tvg-logo="http://103.176.90.154/picons/logos/PPV/DAZN.png" group-title="PT",PT - DAZN 1 UHD
 http://line.golden-plus.xyz/live/fc678bb5dc/4454f65a00f5/250642.ts
-#EXTINF:-1, ===ninha===
 
-#EXTINF:-1 tvg-id="SPORTTV1.pt" tvg-name="Sport TV 01 FHD" tvg-logo="http://top-logos.xyz/pt/sportv1.png" group-title="PT",Sport TV 01 FHD
-http://minhamelhordns.vip:80/62293950/29431157/2341262
-#EXTINF:-1 tvg-id="SPORTTV2.pt" tvg-name="Sport TV 02 FHD" tvg-logo="http://top-logos.xyz/pt/sportv2.png" group-title="PT",Sport TV 02 FHD
-http://minhamelhordns.vip:80/62293950/29431157/2341264
-#EXTINF:-1 tvg-id="SPORTTV3.pt" tvg-name="Sport TV 03 FHD" tvg-logo="http://top-logos.xyz/pt/sportv3.png" group-title="PT",Sport TV 03 FHD
-http://minhamelhordns.vip:80/62293950/29431157/2341266
-#EXTINF:-1 tvg-id="SPORTTV4.pt" tvg-name="Sport TV 04 FHD" tvg-logo="http://top-logos.xyz/pt/sportv4.png" group-title="PT",Sport TV 04 FHD
-http://minhamelhordns.vip:80/62293950/29431157/2341268
-#EXTINF:-1 tvg-id="SPORTTV5.pt" tvg-name="Sport TV 05 FHD" tvg-logo="http://top-logos.xyz/pt/sportv5.png" group-title="PT",Sport TV 05 FHD
-http://minhamelhordns.vip:80/62293950/29431157/2341270
-#EXTINF:-1 tvg-id="BTV.pt" tvg-name="Btv  FHD" tvg-logo="https://i.imgur.com/LKgrMqx.png" group-title="PT",Btv  FHD
-http://minhamelhordns.vip:80/62293950/29431157/2341274
-#EXTINF:-1 tvg-id="BTV.pt" tvg-name="Btv HD" tvg-logo="http://top-logos.xyz/pt/benficatv.png" group-title="PT",Btv HD
-http://minhamelhordns.vip:80/62293950/29431157/2341275
-#EXTINF:-1 tvg-id="" tvg-name="Btv Multicâmeras" tvg-logo="https://i.imgur.com/Cn7dt9w.png" group-title="PT",Btv Multicâmeras
-http://minhamelhordns.vip:80/62293950/29431157/2341276
-#EXTINF:-1 tvg-id="DAZN1.pt" tvg-name="Dazn 01 HD" tvg-logo="http://top-logos.xyz/pt/eleven5.png" group-title="PT",Dazn 01 HD
-http://minhamelhordns.vip:80/62293950/29431157/2341279
-#EXTINF:-1 tvg-id="DAZN2.pt" tvg-name="Dazn 02 HD" tvg-logo="http://top-logos.xyz/pt/eleven5.png" group-title="PT",Dazn 02 HD
-http://minhamelhordns.vip:80/62293950/29431157/2341280
-#EXTINF:-1 tvg-id="DAZN3.pt" tvg-name="Dazn 03 HD" tvg-logo="http://top-logos.xyz/pt/eleven5.png" group-title="PT",Dazn 03 HD
-http://minhamelhordns.vip:80/62293950/29431157/2341281
-#EXTINF:-1 tvg-id="DAZN4.pt" tvg-name="Dazn 04 HD" tvg-logo="http://top-logos.xyz/pt/eleven1.png" group-title="PT",Dazn 04 HD
-http://minhamelhordns.vip:80/62293950/29431157/2341282
-#EXTINF:-1 tvg-id="DAZN5.pt" tvg-name="Dazn 05 HD" tvg-logo="http://top-logos.xyz/pt/eleven1.png" group-title="PT",Dazn 05 HD
-http://minhamelhordns.vip:80/62293950/29431157/2341283
+
+
 
