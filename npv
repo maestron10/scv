@@ -1,42 +1,37 @@
 #EXTM3U
 #EXTINF:-1, ===netromag===
-
-#EXTINF:-1,PT - BTV UHD
-http://netromag.com:80/BXM799M/A8J4TUP/1030818
-#EXTINF:-1,PT - BTV FHD
-http://netromag.com:80/BXM799M/A8J4TUP/763939
-#EXTINF:-1,PT - BTV HD
-http://netromag.com:80/BXM799M/A8J4TUP/763941
-#EXTINF:-1,PT - SPORT TV 1 FHD
-http://netromag.com:80/BXM799M/A8J4TUP/1030794
-#EXTINF:-1,PT - SPORT TV 1 HD
-http://netromag.com:80/BXM799M/A8J4TUP/68419
-#EXTINF:-1,PT - SPORT TV 2 FHD
-http://netromag.com:80/BXM799M/A8J4TUP/764059
-#EXTINF:-1,PT - SPORT TV 3 FHD
-http://netromag.com:80/BXM799M/A8J4TUP/68422
-#EXTINF:-1,PT - SPORT TV 3 HD
-http://netromag.com:80/BXM799M/A8J4TUP/1030799
-#EXTINF:-1,PT - SPORT TV 4 FHD
-http://netromag.com:80/BXM799M/A8J4TUP/764062
-#EXTINF:-1,PT - SPORT TV 5 FHD
-http://netromag.com:80/BXM799M/A8J4TUP/764064
-#EXTINF:-1,PT - BENFICA TV HD
-http://netromag.com:80/BXM799M/A8J4TUP/68416
-#EXTINF:-1,PT - DAZN 1 FHD
-http://netromag.com:80/BXM799M/A8J4TUP/763969
-#EXTINF:-1,PT - DAZN 2 HEVC
-http://netromag.com:80/BXM799M/A8J4TUP/942695
-#EXTINF:-1,PT - DAZN 3 HEVC
-http://netromag.com:80/BXM799M/A8J4TUP/942696
-#EXTINF:-1,PT - DAZN 4 FHD
-http://netromag.com:80/BXM799M/A8J4TUP/763975
-#EXTINF:-1,PT - DAZN 5 FHD
-http://netromag.com:80/BXM799M/A8J4TUP/763977
-#EXTINF:-1,PT - DAZN 6 FHD
-http://netromag.com:80/BXM799M/A8J4TUP/763979
-
-
+#EXTINF:-1 tvg-id="" tvg-name="PT: BTV" tvg-logo="https://docdog.top/logo/countries/portugal/btv.png" group-title="PT",PT: BTV
+http://31.43.191.125:8080/VIP0156170249435241/89d15455e4b0/99492
+#EXTINF:-1 tvg-id="" tvg-name="PT: ELEVEN SPORT 1" tvg-logo="https://docdog.top/logo/countries/portugal/elevensport1.png" group-title="PT",PT: ELEVEN SPORT 1
+http://31.43.191.125:8080/VIP0156170249435241/89d15455e4b0/99475
+#EXTINF:-1 tvg-id="" tvg-name="PT: ELEVEN SPORT 2" tvg-logo="https://docdog.top/logo/countries/portugal/elevensport2.png" group-title="PT",PT: ELEVEN SPORT 2
+http://31.43.191.125:8080/VIP0156170249435241/89d15455e4b0/99476
+#EXTINF:-1 tvg-id="" tvg-name="PT: ELEVEN SPORT 3" tvg-logo="https://docdog.top/logo/countries/portugal/elevensport3.png" group-title="PT",PT: ELEVEN SPORT 3
+http://31.43.191.125:8080/VIP0156170249435241/89d15455e4b0/99477
+#EXTINF:-1 tvg-id="" tvg-name="PT: ELEVEN SPORT 4" tvg-logo="https://docdog.top/logo/countries/portugal/elevensport4.png" group-title="PT",PT: ELEVEN SPORT 4
+http://31.43.191.125:8080/VIP0156170249435241/89d15455e4b0/99478
+#EXTINF:-1 tvg-id="" tvg-name="PT: ELEVEN SPORT 5" tvg-logo="https://docdog.top/logo/countries/portugal/Eleven_Sports_5.png" group-title="PT",PT: ELEVEN SPORT 5
+http://31.43.191.125:8080/VIP0156170249435241/89d15455e4b0/99479
+#EXTINF:-1 tvg-id="" tvg-name="PT: ELEVEN SPORT 6" tvg-logo="https://docdog.top/logo/countries/portugal/elevensports6vip.png" group-title="PT",PT: ELEVEN SPORT 6
+http://31.43.191.125:8080/VIP0156170249435241/89d15455e4b0/99480
+#EXTINF:-1 tvg-id="" tvg-name="PT: EUROSPORT 1" tvg-logo="https://docdog.top/logo/countries/portugal/eurosport-1.png" group-title="PT",PT: EUROSPORT 1
+http://31.43.191.125:8080/VIP0156170249435241/89d15455e4b0/99481
+#EXTINF:-1 tvg-id="" tvg-name="PT: EUROSPORT 2" tvg-logo="https://docdog.top/logo/countries/portugal/eurosport-2.png" group-title="PT",PT: EUROSPORT 2
+http://31.43.191.125:8080/VIP0156170249435241/89d15455e4b0/99482
+#EXTINF:-1 tvg-id="" tvg-name="PT: SPORT TV +" tvg-logo="https://docdog.top/logo/countries/portugal/sport-tv-mais-pt.png" group-title="PT",PT: SPORT TV +
+http://31.43.191.125:8080/VIP0156170249435241/89d15455e4b0/99483
+#EXTINF:-1 tvg-id="" tvg-name="PT: SPORT TV 1" tvg-logo="https://docdog.top/logo/countries/portugal/sporttv1.png" group-title="PT",PT: SPORT TV 1
+http://31.43.191.125:8080/VIP0156170249435241/89d15455e4b0/99484
+#EXTINF:-1 tvg-id="" tvg-name="PT: SPORT TV 2" tvg-logo="https://docdog.top/logo/countries/portugal/sporttv2.png" group-title="PT",PT: SPORT TV 2
+http://31.43.191.125:8080/VIP0156170249435241/89d15455e4b0/99485
+#EXTINF:-1 tvg-id="" tvg-name="PT: SPORT TV 3" tvg-logo="https://docdog.top/logo/countries/portugal/sporttv3.png" group-title="PT",PT: SPORT TV 3
+http://31.43.191.125:8080/VIP0156170249435241/89d15455e4b0/99486
+#EXTINF:-1 tvg-id="" tvg-name="PT: SPORT TV 4" tvg-logo="https://docdog.top/logo/countries/portugal/sporttv4.png" group-title="PT",PT: SPORT TV 4
+http://31.43.191.125:8080/VIP0156170249435241/89d15455e4b0/99487
+#EXTINF:-1 tvg-id="" tvg-name="PT: SPORT TV 5" tvg-logo="https://docdog.top/logo/countries/portugal/sporttv5.png" group-title="PT",PT: SPORT TV 5
+http://31.43.191.125:8080/VIP0156170249435241/89d15455e4b0/99488
+#EXTINF:-1 tvg-id="" tvg-name="PT: SPORT TV 6" tvg-logo="https://docdog.top/logo/countries/portugal/sporttv6.png" group-title="PT",PT: SPORT TV 6
+http://31.43.191.125:8080/VIP0156170249435241/89d15455e4b0/99489
 #EXTINF:-1, ===Plus===
 #EXTINF:-1 tvg-id="" tvg-name="PT: SPORT TV 1" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-07/10be017cdc71bdd0663e43b50d2926b6.png" group-title="PT",PT: SPORT TV 1
 http://plus-smartv.com:2086/didem1201/ka34ab91/444570
